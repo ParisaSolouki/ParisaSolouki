@@ -1,13 +1,18 @@
--  Hi, I’m @ParisaSolouki
--  I am a biomedical engineer with a strong focus on bioelectric systems and expertise in analyzing and processing biosignals, particularly EEG and ECG, for neurology and epilepsy research.
--  My research background encompasses both academic and clinical settings, where I have developed machine learning models and employed advanced signal processing techniques to enhance diagnostic accuracy.
--  Driven by a passion for innovation in healthcare technologies, I leverage these tools to uncover insights that improve patient outcomes.
--  🌱 My goal is to deepen my knowledge and contribute to advancements in medical technology through collaboration and applied research.
+# 👋 Hi, I’m Parisa Solouki
+**Data Analyst** with a passion for turning data into meaningful insights.
 
+I enjoy building analytical solutions that help uncover patterns and support decision-making.  
+My projects cover:
+- Data acquisition (APIs, SQL databases)  
+- Data cleaning & transformation  
+- Exploratory data analysis  
+- Visualization (Power BI, Python)  
+- Interpretation & reporting  
 
+I love writing clean, reproducible code and documenting my work with clear READMEs.
 
-
-<!---
-ParisaSolouki/ParisaSolouki is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### 🛠 Tools & Technologies
+- **Data:** SQL, Relational Databases  
+- **Programming:** Python (pandas, NumPy, Matplotlib)  
+- **Visualization:** Power BI  
+- **Data Workflows:** REST APIs, Web Scraping, EDA  

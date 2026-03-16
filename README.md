@@ -1,4 +1,4 @@
-# 👋 Hi, I’m Parisa
+# Hi, I’m Parisa
 **Data Analyst** with a passion for turning data into meaningful insights.
 
 I enjoy building analytical solutions that help uncover patterns and support decision-making.  

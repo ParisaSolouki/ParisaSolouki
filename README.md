@@ -20,11 +20,6 @@ My work focuses on data quality, exploratory analysis, statistical analysis, and
 - **Data Workflows:** REST APIs, Web Scraping, ETL
 - **Version Control:** Git & GitHub
 
-## Featured Projects
-
-- **[E-Commerce Retail Business Analytics](https://github.com/ParisaSolouki/ecommerce-retail-analytics)** — End-to-end business analytics using Python, SQL, and Power BI.
-- **[GitHub Stars vs. Hacker News Engagement Analysis](https://github.com/ParisaSolouki/github-stars-vs-hackernews-score)** — API-based data collection, SQL analysis, and statistical analysis of online engagement.
-
 ## Connect with Me
 
 [LinkedIn](https://www.linkedin.com/in/parisa-solouki)
